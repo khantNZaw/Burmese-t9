@@ -189,7 +189,7 @@ val NUMERIC_KEYBOARD =
         listOf(
             listOf(
                 KeyItemC(
-                    center = KeyC("1", size = LARGE),
+                    center = KeyC("၁", size = LARGE),
                     bottomLeft = KeyC("$"),
                     bottomRight =
                         getLocalCurrency()?.let {
@@ -201,7 +201,7 @@ val NUMERIC_KEYBOARD =
                         },
                 ),
                 KeyItemC(
-                    center = KeyC("2", size = LARGE),
+                    center = KeyC("၂", size = LARGE),
                     topLeft = KeyC("`"),
                     top = KeyC("^"),
                     topRight = KeyC("´"),
@@ -211,7 +211,7 @@ val NUMERIC_KEYBOARD =
                     left = KeyC("+"),
                 ),
                 KeyItemC(
-                    center = KeyC("3", size = LARGE),
+                    center = KeyC("၃", size = LARGE),
                     left = KeyC("?"),
                     bottomRight = KeyC("€"),
                     bottomLeft = KeyC("£"),
@@ -221,7 +221,7 @@ val NUMERIC_KEYBOARD =
             ),
             listOf(
                 KeyItemC(
-                    center = KeyC("4", size = LARGE),
+                    center = KeyC("၄", size = LARGE),
                     topLeft = KeyC("{"),
                     topRight = KeyC("%"),
                     bottomRight = KeyC("_"),
@@ -229,10 +229,10 @@ val NUMERIC_KEYBOARD =
                     left = KeyC("("),
                 ),
                 KeyItemC(
-                    center = KeyC("5", size = LARGE),
+                    center = KeyC("၅", size = LARGE),
                 ),
                 KeyItemC(
-                    center = KeyC("6", size = LARGE),
+                    center = KeyC("၆", size = LARGE),
                     topLeft = KeyC("|"),
                     topRight = KeyC("}"),
                     right = KeyC(")"),
@@ -243,13 +243,13 @@ val NUMERIC_KEYBOARD =
             ),
             listOf(
                 KeyItemC(
-                    center = KeyC("7", size = LARGE),
+                    center = KeyC("၇", size = LARGE),
                     topLeft = KeyC("~"),
                     bottomRight = KeyC(":"),
                     bottomLeft = KeyC("<"),
                 ),
                 KeyItemC(
-                    center = KeyC("8", size = LARGE),
+                    center = KeyC("၈", size = LARGE),
                     topLeft = KeyC("\""),
                     topRight = KeyC("'"),
                     bottomRight = KeyC("-"),
@@ -258,7 +258,7 @@ val NUMERIC_KEYBOARD =
                     left = KeyC(","),
                 ),
                 KeyItemC(
-                    center = KeyC("9", size = LARGE),
+                    center = KeyC("၉", size = LARGE),
                     top = KeyC("&"),
                     topRight = KeyC("°"),
                     bottomRight = KeyC(">"),
@@ -269,7 +269,7 @@ val NUMERIC_KEYBOARD =
             ),
             listOf(
                 KeyItemC(
-                    center = KeyC("0", size = LARGE),
+                    center = KeyC("၀", size = LARGE),
                     widthMultiplier = 2,
                 ),
                 SPACEBAR_SKINNY_KEY_ITEM,
